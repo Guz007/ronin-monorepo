@@ -14,11 +14,11 @@ packages/
   ui/             @ronin/ui     — shared components (populated when a second app lands)
 ```
 
-Planned apps (roadmap order):
+Apps (roadmap order):
 
-1. `apps/web` — landing page + lead capture (this repo, now)
-2. `apps/nutrition` — precision-nutrition calculator (lead magnet / digital product seed)
-3. `apps/logbook` — combat-athlete training-log PWA (Ronin Quant SaaS seed)
+1. `apps/web` — landing page + lead capture ✅ shipped
+2. `apps/nutrition` — precision-nutrition calculator ✅ shipped
+3. `apps/logbook` — combat-athlete training-log PWA (next; Ronin Quant SaaS seed)
 
 ## Commands
 
@@ -30,8 +30,14 @@ npm run lint         # lint @ronin/web
 npx turbo build      # build all workspaces via Turborepo cache
 ```
 
-Deploy: `apps/web/dist` is a plain static site — Vercel, Cloudflare Pages,
-Netlify, or GitHub Pages all work. Free tiers are sufficient.
+Deploy: GitHub Pages from the `gh-pages` branch.
+
+- Live site: https://guz007.github.io/ronin-monorepo/ (landing at `/`,
+  calculator at `/nutrition/`)
+- The branch is an assembled static bundle: `apps/web/dist` at the root,
+  `apps/nutrition/dist` under `nutrition/`, plus an empty `.nojekyll`.
+- Re-deploy after changes: rebuild both workspaces, reassemble the bundle,
+  force-push `gh-pages`.
 
 ## Standards
 

@@ -9,7 +9,8 @@
   ],
   "scripts": {
     "dev": "npm run dev --workspace=@ronin/web",
-    "build": "npm run build --workspace=@ronin/web",
+    "dev:nutrition": "npm run dev --workspace=@ronin/nutrition",
+    "build": "npm run build --workspace=@ronin/web && npm run build --workspace=@ronin/nutrition",
     "lint": "npm run lint --workspace=@ronin/web",
     "turbo": "turbo"
   },
