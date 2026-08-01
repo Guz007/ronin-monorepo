@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Ronin Concepts theme — dark martial minimalism.
+ * Ink background, bone text, one vermillion accent. Mirrors the canonical
+ * tokens in packages/core/src/tokens.ts — keep both in sync.
+ */
+@layer base {
+  :root {
+    --background: 60 4% 5%;          /* ink #0D0D0C */
+    --foreground: 44 6% 89%;         /* bone #EBE7DC */
+    --card: 60 4% 8%;
+    --card-foreground: 44 6% 89%;
+    --popover: 60 4% 8%;
+    --popover-foreground: 44 6% 89%;
+    --primary: 10 75% 46%;           /* vermillion #CE3A1D */
+    --primary-foreground: 44 6% 92%;
+    --secondary: 60 4% 12%;
+    --secondary-foreground: 44 6% 89%;
+    --muted: 60 4% 12%;
+    --muted-foreground: 44 8% 54%;   /* ash #96907F */
+    --accent: 60 4% 12%;
+    --accent-foreground: 44 6% 89%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 44 6% 92%;
+    --border: 60 4% 15%;             /* line #262624 */
+    --input: 60 4% 18%;
+    --ring: 10 75% 46%;
+    --radius: 0.125rem;
+    --sidebar-background: 60 4% 7%;
+    --sidebar-foreground: 44 6% 89%;
+    --sidebar-primary: 10 75% 46%;
+    --sidebar-primary-foreground: 44 6% 92%;
+    --sidebar-accent: 60 4% 12%;
+    --sidebar-accent-foreground: 44 6% 89%;
+    --sidebar-border: 60 4% 15%;
+    --sidebar-ring: 10 75% 46%;
+  }
+
+  .dark {
+    --background: 60 4% 5%;
+    --foreground: 44 6% 89%;
+    --card: 60 4% 8%;
+    --card-foreground: 44 6% 89%;
+    --popover: 60 4% 8%;
+    --popover-foreground: 44 6% 89%;
+    --primary: 10 75% 46%;
+    --primary-foreground: 44 6% 92%;
+    --secondary: 60 4% 12%;
+    --secondary-foreground: 44 6% 89%;
+    --muted: 60 4% 12%;
+    --muted-foreground: 44 8% 54%;
+    --accent: 60 4% 12%;
+    --accent-foreground: 44 6% 89%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 44 6% 92%;
+    --border: 60 4% 15%;
+    --input: 60 4% 18%;
+    --ring: 10 75% 46%;
+    --sidebar-background: 60 4% 7%;
+    --sidebar-foreground: 44 6% 89%;
+    --sidebar-primary: 10 75% 46%;
+    --sidebar-primary-foreground: 44 6% 92%;
+    --sidebar-accent: 60 4% 12%;
+    --sidebar-accent-foreground: 44 6% 89%;
+    --sidebar-border: 60 4% 15%;
+    --sidebar-ring: 10 75% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  ::selection {
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+  }
+  /* Native number-input spinners are off-brand */
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+}

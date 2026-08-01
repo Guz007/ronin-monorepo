@@ -2,6 +2,8 @@ const links = [
   { label: 'Disciplines', href: '#disciplines' },
   { label: 'Method', href: '#method' },
   { label: 'Standards', href: '#standards' },
+  // Relative path — works on any deploy mount (root or project subpath)
+  { label: 'Nutrition Calculator', href: 'nutrition/' },
 ]
 
 export default function Nav() {

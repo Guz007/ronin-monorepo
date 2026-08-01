@@ -13,7 +13,7 @@ export default function Contact() {
           Contact
         </p>
         <h2 className="mt-4 max-w-3xl font-display text-4xl font-bold uppercase tracking-tight md:text-5xl">
-          Start with a 60-minute assessment.
+          Start with an assessment call.
         </h2>
         <p className="mt-6 max-w-2xl leading-relaxed text-muted-foreground">
           No sales pitch. The assessment establishes your baseline and decides
@@ -33,19 +33,26 @@ export default function Contact() {
         </ul>
 
         <div className="mt-10 flex flex-wrap items-center gap-4">
-          {/* TODO: replace with the real Cal.com booking link once created */}
           <a
-            href="https://cal.com/"
+            href="https://cal.com/ricardo-guzman-drtj79/30min"
             target="_blank"
             rel="noreferrer"
             className="bg-vermillion px-6 py-3 font-mono text-sm uppercase tracking-[0.2em] text-primary-foreground transition-colors hover:bg-vermillion-hot"
           >
-            Book via Cal.com
+            Book Assessment — 30 min
+          </a>
+          <a
+            href="https://cal.com/ricardo-guzman-drtj79/15min"
+            target="_blank"
+            rel="noreferrer"
+            className="border border-border px-6 py-3 font-mono text-sm uppercase tracking-[0.2em] text-foreground transition-colors hover:border-foreground"
+          >
+            15-min Intro Call
           </a>
           {/* TODO: replace with the real business inbox */}
           <a
             href="mailto:train@roninconcepts.com"
-            className="border border-border px-6 py-3 font-mono text-sm uppercase tracking-[0.2em] text-foreground transition-colors hover:border-foreground"
+            className="font-mono text-sm uppercase tracking-[0.2em] text-muted-foreground transition-colors hover:text-foreground"
           >
             train@roninconcepts.com
           </a>
