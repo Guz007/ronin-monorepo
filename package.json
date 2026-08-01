@@ -1,0 +1,22 @@
+{
+  "name": "ronin-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@ronin/web",
+    "build": "npm run build --workspace=@ronin/web",
+    "lint": "npm run lint --workspace=@ronin/web",
+    "turbo": "turbo"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
